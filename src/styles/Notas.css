@@ -1,0 +1,108 @@
+.page-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 16px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.page-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #4a148c;
+  margin: 0 0 24px;
+}
+
+.form-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+  margin-bottom: 28px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 140px auto;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.form-grid select,
+.form-grid input {
+  padding: 10px 14px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+  color: #212121;
+  background: #fafafa;
+}
+
+.form-grid select:focus,
+.form-grid input:focus {
+  border-color: #7b1fa2;
+  background: #fff;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+}
+
+.data-table thead tr {
+  background: rgba(123, 31, 162, 0.82);
+  color: #fff;
+}
+
+.data-table th {
+  padding: 12px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.data-table td {
+  padding: 11px 16px;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.data-table tbody tr:hover {
+  background: #fdf4ff;
+}
+
+.data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.nota-badge {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.nota-aprovado {
+  background: rgba(56, 142, 60, 0.15);
+  color: #2e7d32;
+}
+
+.nota-reprovado {
+  background: rgba(211, 47, 47, 0.13);
+  color: #c62828;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 32px;
+  color: #9e9e9e;
+  font-size: 14px;
+}
